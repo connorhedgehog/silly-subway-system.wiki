@@ -11,7 +11,7 @@ Regarding the turtle, it's recommended to put it a few blocks back with water fl
 
 Make sure the turtle is connected to the storage, since it's what picks up the items and moves them.
 
-Once you have a physical setup, just run the installer on each, choosing the corresponding option. Make sure to read the info about private keys (or see the [wiki page]() about them), and the ATM should be functional!
+Once you have a physical setup, just run the installer on each, choosing the corresponding option. Make sure to read the info about private keys (or see the [wiki page](https://github.com/connorhedgehog/silly-subway-system/wiki/Private-Keys) about them), and the ATM should be functional!
 
 
 

@@ -21,6 +21,8 @@ For the turns, they're pretty simple. Set up your turns like this, with a redsto
 
 <img width="191" height="188" alt="image" src="https://github.com/user-attachments/assets/e6f30ecd-b828-4ea8-9f57-6985a2d02533" />
 
+The minecart will usually go straight across these, but when the specific destination is chosen, the redstone relay powers the rail and makes it turn the other direction.
+
 If yours are the opposite of this, don't worry. Just keep this in mind for the config, and continue setting up as normal.
 
 You can have 4 destinations maximum. The last destination, or the only one if you only have 1 total, is the one going straight across the turns without turning.
